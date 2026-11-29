@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b8usd1neajsv8"]
+
+[node name="Node2D" type="Node2D" unique_id=1720767972]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1867488699]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=151262819]
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=424100821]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=391165312]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1967590098]
